@@ -14,23 +14,10 @@
 **A modern, full-featured blog platform built with the MERN stack.**  
 Write, publish, comment, and engage — all in one beautiful dark-themed app.
 
-[Live Demo](#) · [Report Bug](#) · [Request Feature](#)
-
 </div>
 
 ---
 
-## 📸 Screenshots
-
-| Home Page | Post Detail | Dashboard |
-|-----------|-------------|-----------|
-| ![Home](#) | ![Post](#) | ![Dashboard](#) |
-
-| Login | Register | Profile |
-|-------|----------|---------|
-| ![Login](#) | ![Register](#) | ![Profile](#) |
-
----
 
 ## ✨ Features
 
